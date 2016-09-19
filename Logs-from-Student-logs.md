@@ -54,3 +54,5 @@ Life makes sense.
 I also finished my UI quiz about Dance Moms!
 
 ![](http://i.imgur.com/9Yc9USU.png)
+
+![](http://i.imgur.com/undefined.png)
