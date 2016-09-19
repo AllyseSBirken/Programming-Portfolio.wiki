@@ -42,3 +42,9 @@ I am currently trying to make an "end" scene.
 I thought that I added everything I needed but it doesn't work and I don't know why. 
 It's not going so well... Per usual.
 But I will figure it out! Hopefully soon!
+
+##9/19/16
+```
+ endingScene = new LabelScene("Congrats!", "You have finished the quiz!", homeAction, null);
+ stage.addScene("endingScene", endingScene);
+```
