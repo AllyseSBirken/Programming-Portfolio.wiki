@@ -52,3 +52,5 @@ Life makes sense.
  stage.addScene("endingScene", endingScene);
 ```
 I also finished my UI quiz about Dance Moms!
+
+![](http://i.imgur.com/9Yc9USU.png)
