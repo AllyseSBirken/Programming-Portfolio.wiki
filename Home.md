@@ -1,3 +1,3 @@
 ##Welcome to the Programming-Portfolio wiki!
 
-This is my 2017 Mechatronics programming portfolio. 
+This is my weekly 2017 Mechatronics programming portfolio. 
