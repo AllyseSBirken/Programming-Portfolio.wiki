@@ -44,7 +44,11 @@ It's not going so well... Per usual.
 But I will figure it out! Hopefully soon!
 
 ##9/19/16
-```
+Today, I realized that there is a difference between ```ButtonScene``` and ```LabelScene```. 
+It seems stupid but ButtonScene is for buttons and a LabelScene doesn't have buttons. 
+Life makes sense.
+```javascript
  endingScene = new LabelScene("Congrats!", "You have finished the quiz!", homeAction, null);
  stage.addScene("endingScene", endingScene);
 ```
+I also finished my UI quiz about Dance Moms!
