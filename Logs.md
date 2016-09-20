@@ -56,3 +56,8 @@ I also finished my UI quiz about Dance Moms!
 ![](http://i.imgur.com/9Yc9USU.png)
 
 ![](http://i.imgur.com/iBGIBz8.png)
+
+##9/20/16
+Today, I helped Sophia and Jennifer with creating their wiki pages.
+I also completed my binder in preparation for the check tomorrow.
+I had a meeting with my counselor so I missed the entire period(aka didn't get to work) 
