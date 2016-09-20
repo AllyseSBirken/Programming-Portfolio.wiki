@@ -272,3 +272,6 @@ window.mouseDragged = stage.mouseDragged.bind(stage);
 window.mouseReleased = stage.mouseReleased.bind(stage);
 
 ```
+
+to view:
+[View my UI](http://localhost:8000/SceneSetup-Examples/)
