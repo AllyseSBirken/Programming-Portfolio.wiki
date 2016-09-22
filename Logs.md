@@ -61,3 +61,7 @@ I also finished my UI quiz about Dance Moms!
 Today, I helped Sophia and Jennifer with creating their wiki pages.
 I also completed my binder in preparation for the check tomorrow.
 I had a meeting with my counselor so I missed the entire period(aka didn't get to work) 
+
+##9/22/16
+Today, I began creating my UI for the hardware.
+
