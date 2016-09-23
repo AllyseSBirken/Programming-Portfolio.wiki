@@ -65,5 +65,7 @@ I had a meeting with my counselor so I missed the entire period(aka didn't get t
 ##9/22/16
 Today, I began creating my UI for the hardware.
 I also sorted all of my programming files into the correct folder.
+
+##9/23/16
 In first period, we made videos of people taking our custom UI quizzes. 
 
