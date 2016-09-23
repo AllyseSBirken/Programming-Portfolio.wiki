@@ -275,3 +275,4 @@ window.mouseReleased = stage.mouseReleased.bind(stage);
 
 to view:
 [View my UI](http://localhost:8000/SceneSetup-Examples/)
+*you have to set up the sever first using the CMD bar*
