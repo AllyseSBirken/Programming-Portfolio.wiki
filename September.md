@@ -68,4 +68,7 @@ I also sorted all of my programming files into the correct folder.
 
 ##9/23/16
 In first period, we made videos of people taking our custom UI quizzes. 
+I also worked on my UI with the HW (Motion Machine).
+
+![](http://i.imgur.com/SiCDD1n.png)
 
