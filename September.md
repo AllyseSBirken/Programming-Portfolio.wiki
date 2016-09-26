@@ -76,4 +76,5 @@ I also finished my UI with the HW for the Motion Machine.
 ##9/26/16
 Today, I began creating UI for the pneumatic arm. 
 In first period, I *broke* everything. *yayyy*
+I fixed it in 4th period!
 
