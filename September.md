@@ -72,3 +72,8 @@ I also finished my UI with the HW for the Motion Machine.
 
 ![](http://i.imgur.com/SiCDD1n.png)
 
+
+##9/26/16
+Today, I began creating UI for the pneumatic arm. 
+In first period, I *broke* everything. *yayyy*
+
