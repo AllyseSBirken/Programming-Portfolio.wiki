@@ -78,3 +78,7 @@ Today, I began creating UI for the pneumatic arm.
 In first period, I *broke* everything. *yayyy*
 I fixed it in 4th period!
 
+##9/27/16
+Today, I tried adding an admin button and everything broke part 1,000,000.
+And it's really hot.
+It's a *great* day.
