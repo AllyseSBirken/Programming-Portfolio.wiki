@@ -82,3 +82,9 @@ I fixed it in 4th period!
 Today, I tried adding an admin button and everything broke part 1,000,000.
 And it's really hot.
 It's a *great* day.
+
+##9/28/16
+Today, we didn't have group therapy...```rip``` 
+I also fixed the admin button issue. 
+The admin button now appears on all scenes.
+The password for the admin button is 2016.
