@@ -88,3 +88,5 @@ Today, we didn't have group therapy...```rip```
 I also fixed the admin button issue. 
 The admin button now appears on all scenes.
 The password for the admin button is 2016.
+
+![](http://i.imgur.com/nHxHzxK.png)
