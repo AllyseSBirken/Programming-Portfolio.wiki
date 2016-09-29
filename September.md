@@ -98,3 +98,22 @@ Shout out to Kenny for fixing it.
 The BCSketch stuff needed to be in front of the admin stuff.
 
 ![](http://i.imgur.com/DdR6FDm.png)
+
+```javascipt
+
+MachinePanel.prototype.infoButtonAction = function(){
+  console.log("info button clicked");
+  this.infoButton.disable();
+  var infoText ="Move the ball throughout the track";
+  this.infoPopup = new InfoButtonAction(infoText, this.infoAction.bind(this));
+  this.infoPopup.z = 10;
+  this.infoButtonSym = this.addActor(this.infoPopup);
+ }
+ 
+  MachinePanel.prototype.infoAction = function() {
+    this.removeActor(this.infoButtonSym);
+    this.infoButtonSym = null;
+    console.log("info button disappear");
+    this.infoButton.enable();
+ }
+```
