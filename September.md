@@ -90,3 +90,9 @@ The admin button now appears on all scenes.
 The password for the admin button is 2016.
 
 ![](http://i.imgur.com/nHxHzxK.png)
+
+##9/29/16
+Today, I put the info button on the scenes that needed it.
+I've been getting the same error over and over again.
+Shout out to Kenny for fixing it.
+The BCSketch stuff needed to be in front of the admin stuff
