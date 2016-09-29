@@ -116,3 +116,5 @@ MachinePanel.prototype.infoButtonAction = function(){
     this.infoButton.enable();
  }
 ```
+I also created a play or demo scene for the motion machine.
+Now I have to create one for the pneumatic arm.
