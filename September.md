@@ -100,7 +100,6 @@ The BCSketch stuff needed to be in front of the admin stuff.
 ![](http://i.imgur.com/DdR6FDm.png)
 
 ```javascipt
-
 MachinePanel.prototype.infoButtonAction = function(){
   console.log("info button clicked");
   this.infoButton.disable();
