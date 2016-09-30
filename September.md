@@ -118,3 +118,8 @@ MachinePanel.prototype.infoButtonAction = function(){
 ```
 I also created a play or demo scene for the motion machine.
 Now I have to create one for the pneumatic arm.
+
+##9/30/16
+Today, I added a play or demo scene for the pneumatic arm.
+I also switched some transitions because I thought I needed to.
+But that broke my program so I have to fix it.
