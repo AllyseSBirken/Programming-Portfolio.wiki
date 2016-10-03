@@ -123,3 +123,5 @@ Now I have to create one for the pneumatic arm.
 Today, I added a play or demo scene for the pneumatic arm.
 I also switched some transitions because I thought I needed to.
 But that broke my program so I have to fix it.
+In 4th, I fixed it.
+I also added a slider to my motion machine UI and it works with my hardware. 
