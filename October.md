@@ -1,2 +1,2 @@
 ##10/3/16
-Today, I worked on code. 
+Today, I started working on the spin-y thing for the pneumatic arm!
