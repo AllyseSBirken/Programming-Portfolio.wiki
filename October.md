@@ -29,3 +29,5 @@ function secondHomeAction() {
   stage.transitionTo('GameScene');
 }
 ```
+
+![](http://i.imgur.com/MymOAOE.png)
