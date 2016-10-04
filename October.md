@@ -8,3 +8,24 @@ Stupid Arduino is being stupid.
 
 ##10/4/16
 In first period, I finished my performance review. 
+I also made 2 homeActions. 
+One goes to the start page and the other goes to GameScene
+ ```javascript
+
+function homeAction() {
+  try { 
+    stage.getScene(stage.activeSceneName).resetScene(); 
+  } catch(e) {
+    console.log("no reset function");
+  }
+  stage.transitionTo('ConsoleOpeningScene');
+}
+function secondHomeAction() {
+  try { 
+    stage.getScene(stage.activeSceneName).resetScene(); 
+  } catch(e) {
+    console.log("no reset function");
+  }
+  stage.transitionTo('GameScene');
+}
+```
