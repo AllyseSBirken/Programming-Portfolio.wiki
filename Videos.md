@@ -9,3 +9,6 @@
 
 ##Business Team Tumbler
 [Business Team ](https://youtu.be/IIf8VApvoOI)
+
+##Using CMD to connect to the server
+[CMDPrompt](https://youtu.be/2cZx9xLIMy0)
