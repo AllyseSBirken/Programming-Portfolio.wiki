@@ -31,3 +31,5 @@ function secondHomeAction() {
 ```
 
 ![](http://i.imgur.com/MymOAOE.png)
+
+I also figured out how to get into the Solidworks Vault to get screen shots to put in my UI. 
