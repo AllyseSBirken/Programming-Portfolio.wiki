@@ -33,3 +33,12 @@ function secondHomeAction() {
 ![](http://i.imgur.com/MymOAOE.png)
 
 I also figured out how to get into the Solidworks Vault to get screen shots to put in my UI. 
+
+##10/6/16
+Today, I added images to my buttons.
+Now you can see pictures of the Pneumatic Arm and Motion Machine when you are on GameScene. 
+I also created demo code for the demo button.
+I also (with the help of Liam) added in a loading page.
+The loading page pops up when the demo is running. 
+We tried to create a function that stopped the loading screen after the demo ended but that broke everything.
+Hopefully, I will fix that tomorrow/ soon.
