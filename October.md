@@ -43,3 +43,8 @@ The loading page pops up when the demo is running.
 We tried to create a function that stopped the loading screen after the demo ended but that broke everything.
 Hopefully, I will fix that tomorrow/ soon.
 ![](http://i.imgur.com/miMhRLP.png)
+
+##10/7/16 
+Today, I finished the stage.pause stuff aka completed the demo part. 
+I also leaned about breakpoints when you hit F12.
+They seem to be very useful later in my programming life. 
