@@ -42,3 +42,4 @@ I also (with the help of Liam) added in a loading page.
 The loading page pops up when the demo is running. 
 We tried to create a function that stopped the loading screen after the demo ended but that broke everything.
 Hopefully, I will fix that tomorrow/ soon.
+![](http://i.imgur.com/miMhRLP.png)
