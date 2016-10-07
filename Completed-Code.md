@@ -203,3 +203,207 @@ window.mousePressed = stage.mousePressed.bind(stage);
 window.mouseDragged = stage.mouseDragged.bind(stage);
 window.mouseReleased = stage.mouseReleased.bind(stage);
 ```
+
+##Machine Panel Code for 1st UI
+
+```javascript
+"use strict"; //This causes it to be executed in "strict" mode which prevents some unsafe syntax
+
+function MachinePanel() {
+	
+  /////////////////////////////// BASIC SETUP ///////////////////////////////
+	
+  Scene.call(this); //Necessary for all custom scenes calls the default Scene constructor
+  
+  attrs = {size:25, leading:25}; //Redefining the size of text for smaller text fields
+  
+  //Setting maximum variables
+  this.maxDistance = 200;
+  
+  //Creating the colorful "Mondrian" border and adding it to the scene
+  this.bgBorder = new BackgroundBorder();
+  this.addActor(this.bgBorder);
+  
+  //Creating and adding the HomeButton and giving it the homeAction defined in sketch.js
+  this.homeButton = new HomeButton(homeAction);
+  this.addActor(this.homeButton);
+  
+  //Creating and adding the title text
+  this.title = new Label(windowWidth/2, windowHeight*0.16, "Motion Machine Control Panel", {size:60, leading:50});
+  this.addActor(this.title);
+  
+  //var AdminButton;
+  this.AdminButton = new AdminButton(adminAction);
+  this.addActor(this.AdminButton);
+  //this.addActor(new AdminButton(adminAction));
+  
+   this.infoButton = new InfoButton(this.infoButtonAction.bind(this));
+   this.addActor(this.infoButton);
+  
+  /////////////////////////////// BUTTONS /////////////////////////////////
+  
+  // Create custom buttons to add to scene using "Textbutton" constructor
+  // function TextButton(x pos, y pos, width, height, bgColor, text, textattrs, action, shape, nudge) {
+  
+  this.stairsOn = new TextButton(
+                  windowWidth*0.2 - 100, // x position
+									windowHeight*0.3 - 50, // y position
+									100, // width of button
+									100, // height of button
+									"teal", // color of button
+									"Stairs-On", // text on button
+									attrs, // text attributes
+									this.ActionStairsOn.bind(this), // action to call
+									'rect'); // shape
+  this.addActor(this.stairsOn); // Adds button "actor" to the scene
+  
+   this.gateUp = new TextButton(
+                  windowWidth*0.5 - 150,
+									windowHeight*0.3 - 50,
+									200,
+									100,
+									BLUE,
+									"Gate-Up",
+									attrs,
+									this.ActionGateUp.bind(this),
+									'rect'); 
+  this.addActor(this.gateUp);
+  
+  this.CartUp = new TextButton(
+                  windowWidth*0.8 - 100,
+									windowHeight*0.3 - 50,
+									100,
+									100,
+									"aquamarine",
+									"Cart-Up",
+									attrs,
+									this.ActionCartUp.bind(this),
+									'rect'); 
+  this.addActor(this.CartUp);
+  
+  this.stairsOff = new TextButton(
+                  windowWidth*0.2 - 100,
+									windowHeight*0.5 - 50,
+									100,
+									100,
+									"aqua",
+									"Stairs-Off",
+									attrs,
+									this.StairsOffAction.bind(this),
+									'rect'); 
+  this.addActor(this.stairsOff); 
+  
+    this.gateDown = new TextButton(
+                  windowWidth*0.5 - 150,
+									windowHeight*0.5 - 50,
+									200,
+									100,
+									YELLOW,
+									"Gate-Down",
+									attrs,
+									this.ActionGateDown.bind(this),
+									'rect'); 
+  this.addActor(this.gateDown);
+  
+  this.CartDown = new TextButton(
+                  windowWidth*0.8 - 100,
+									windowHeight*0.5 - 50,
+									100,
+									100,
+									"green",
+									"Cart-Down",
+									attrs,
+									this.ActionCartDown.bind(this),
+									'rect'); 
+  this.addActor(this.CartDown);
+  
+  // Creates custom slider buttons
+  // function Slider(x pos, y pos, width, min value of slider, max value of slider, default value where the button starts, action) {
+  var fixedSliderSize = windowWidth*0.5; 
+  this.fixedPositionSlider =  new Slider(
+                           windowWidth*0.15, // x position
+                           windowHeight*0.73, // y position
+                           fixedSliderSize, // size of slider
+                           0, // min value of slider
+                           200, // max value of slider
+                           0, // default value of slider
+                            this.fixedChangePosition.bind(this)); // action to call on slider change
+  this.fixedPositionSlider.sliderImage(logo); // "sliderImage" sets the image of the knob of the slider object
+  this.addActor(this.fixedPositionSlider); // adds slider to scene
+
+  // Label adds text to a scene
+  // function Label(x pos, y pos, text, textattrs, width, height) 
+  this.fixedSlideLabel = new Label(
+                       windowWidth*0.4, // x position
+                       windowHeight*0.63, // y position
+                       "Position\n\n\n0mm                                         200mm", // text
+                       {size: windowWidth*0.03, leading: windowHeight*0.09}); // text attributes
+  this.addActor(this.fixedSlideLabel); // adds text to scene
+}
+
+_inherits(MachinePanel, Scene); // NECESSARY, DO NOT FORGET - PUT AT END OF CONSTRUCTOR
+
+///////////////////////////////// BUTTON SUB FUNCTIONS //////////////////////////////////
+
+
+// Turns on stairs
+MachinePanel.prototype.ActionStairsOn = function() {
+  console.log("Stairs-On");
+  MOTIONMACHINE.master.events.stepsOn();
+}
+
+// Turns on Gate/Makes the gate move up
+MachinePanel.prototype.ActionGateUp = function() {
+  console.log("Gate-Up");
+  MOTIONMACHINE.master.events.openGate();
+}
+// Turns on Cart/makes the cart move up
+MachinePanel.prototype.ActionCartUp = function() {
+  console.log("Cart-Up");
+  MOTIONMACHINE.master.events.moveUp();
+}
+// Turns off Stairs
+MachinePanel.prototype.StairsOffAction = function() {
+  console.log("Stairs-Off");
+  MOTIONMACHINE.master.events.stepsOff();
+}
+// Turns off Gate/makes the gate move down
+MachinePanel.prototype.ActionGateDown = function() {
+  console.log("Gate-Down");
+  MOTIONMACHINE.master.events.closeGate();
+}
+// Turns off Cart
+MachinePanel.prototype.ActionCartDown = function() {
+  console.log("Cart-Down");
+  MOTIONMACHINE.master.events.findHome();
+ 
+}
+
+//This creates the information button.
+//The info button, when clicked, displays the instructions on how to play the game. 
+MachinePanel.prototype.infoButtonAction = function(){
+  console.log("info button clicked");
+  this.infoButton.disable();
+  var infoText ="Move the ball throughout the track";
+  this.infoPopup = new InfoButtonAction(infoText, this.infoAction.bind(this));
+  this.infoPopup.z = 10;
+  this.infoButtonSym = this.addActor(this.infoPopup);
+ }
+ 
+  MachinePanel.prototype.infoAction = function() {
+    this.removeActor(this.infoButtonSym);
+    this.infoButtonSym = null;
+    console.log("info button disappear");
+    this.infoButton.enable();
+ }
+ 
+ //This creates/adds in the slider
+ //The slider will change the stepper position values. 
+MachinePanel.prototype.fixedChangePosition = function(slidePosition) {
+  console.log("Curret value of Fslider is " + slidePosition);
+  manager.change(MOTIONMACHINE.master.values.stepperPosition, slidePosition);
+  //console.log("Curret value of the variable is " + PERPETUALBALLEVENTTT.master.values.railPosition);
+  
+}
+
+```
