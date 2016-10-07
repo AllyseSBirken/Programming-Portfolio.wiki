@@ -48,3 +48,5 @@ Hopefully, I will fix that tomorrow/ soon.
 Today, I finished the stage.pause stuff aka completed the demo part. 
 I also leaned about breakpoints when you hit F12.
 They seem to be very useful later in my programming life. 
+I finished my UI with the hardware!
+Now off to work on console 13 and unknown number.
