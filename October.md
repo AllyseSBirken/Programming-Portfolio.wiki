@@ -50,3 +50,8 @@ I also leaned about breakpoints when you hit F12.
 They seem to be very useful later in my programming life. 
 I finished my UI with the hardware!
 Now off to work on console 13 and 7.
+
+##10/10/16
+Today, I started working on the UI for console 13.
+The pre-existing code is REALLY confusing and it's not working.
+I'm trying to fix it but it's being stupid and I am very frustrated. 
