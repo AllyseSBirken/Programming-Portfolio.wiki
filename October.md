@@ -53,5 +53,7 @@ Now off to work on console 13 and 7.
 
 ##10/10/16
 Today, I started working on the UI for console 13.
-The pre-existing code is REALLY confusing and it's not working.
+The pre-existing code is REALLY confusing and it's dumb.
+They made the UI so much harder than it really needed to be.
+I really want to redo the whole UI but I feel like that would take too long.
 I'm trying to fix it but it's being stupid and I am very frustrated. 
