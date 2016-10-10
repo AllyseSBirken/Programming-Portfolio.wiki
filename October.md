@@ -58,3 +58,4 @@ They made the UI so much harder than it really needed to be.
 I really want to redo the whole UI but I feel like that would take too long.
 I'm trying to fix it but it's being stupid and I am very frustrated. 
 I just figured out what I am doing wrong.. I was adding things to the WRONG CONSOLES INDEX.
+I strongly dislike everything at the moment. 
