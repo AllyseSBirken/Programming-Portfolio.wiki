@@ -59,3 +59,9 @@ I really want to redo the whole UI but I feel like that would take too long.
 I'm trying to fix it but it's being stupid and I am very frustrated. 
 I just figured out what I am doing wrong.. I was adding things to the WRONG CONSOLES INDEX.
 I strongly dislike everything at the moment. 
+
+##10/11/16
+Today I started the hardware side of the console because the UI is too messed up.
+Anna got the fishy tank spinning and I changed the code so now you can input different values to alter the speed.
+I also wrote code for the magnetic vortex and hopefully it works.
+I didn't get to try it out.
