@@ -85,4 +85,7 @@ There were some sensors and drivers plugged into the wrong Arduino board and tha
 I tried to add in the last piston because Will may have found the correct pin for it.
 The side of the piston is shattered so its kind of scary making it go.
 Hopefully it doesn't explode into pieces/gets replaced soon!
+We also got rid of the center game because it was consistently in the way. 
+
+![](http://i.imgur.com/undefined.jpg)
 
