@@ -87,5 +87,5 @@ The side of the piston is shattered so its kind of scary making it go.
 Hopefully it doesn't explode into pieces/gets replaced soon!
 We also got rid of the center game because it was consistently in the way. 
 
-![](http://i.imgur.com/undefined.jpg)
+![](http://i.imgur.com/OG08BOL.jpg)
 
