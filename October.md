@@ -65,3 +65,23 @@ Today I started the hardware side of the console because the UI is too messed up
 Anna got the fishy tank spinning and I changed the code so now you can input different values to alter the speed.
 I also wrote code for the magnetic vortex and hopefully it works.
 I didn't get to try it out.
+
+##10/13/16
+Today, the consoles were moving around to create more working space so I helped move things around. 
+The consoles are now against the wall where a line of computers used to be.
+
+##10/14/16
+We got all of the mechanisms working (kind of).
+We are having issues with the pistons. 
+3 of them work and 2 work occasionally.
+There is probably something wrong with the electrical/wiring side.
+
+#10/17/16
+I worked on the hardware all of class.
+I also rewired a ton and that made the pistons work.
+There were some sensors and drivers plugged into the wrong Arduino board and that is why some of the pistons weren't working.
+
+##10/18/16 
+I tried to add in the last piston because Will may have found the correct pin for it.
+The side of the piston is shattered so its kind of scary making it go.
+Hopefully it doesn't explode into pieces/gets replaced soon!
