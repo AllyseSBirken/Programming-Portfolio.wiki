@@ -89,3 +89,9 @@ We also got rid of the center game because it was consistently in the way.
 
 ![](http://i.imgur.com/OG08BOL.jpg)
 
+##10/20/16
+This morning, we figured out how to get the last piston to move.
+Now all of the hardware (that we have) works (for the most part). 
+I came across an issue with one of the sensors.
+I wanted to use it at the end of SpinnyLifter but the code is on AMIB 1 and the sensor plugged into AMIB 2.
+I feel like there is probably a way to do it but I am not entirely sure right now. 
