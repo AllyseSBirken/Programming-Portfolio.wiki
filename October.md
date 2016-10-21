@@ -101,3 +101,4 @@ Today, I added values to the swishy boats.
 They all work and the values run correctly.
 Initially, the acceleration was really slow so I changed it to go faster.
 Hint: when you check values, you type in value NOT event when in the state. 
+I also learned how to use the air compressor. 
