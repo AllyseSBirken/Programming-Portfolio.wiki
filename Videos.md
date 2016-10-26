@@ -12,3 +12,6 @@
 
 ##Using CMD to connect to the server
 [CMDPrompt](https://youtu.be/2cZx9xLIMy0)
+
+##Beginning Console 13
+[Beginning Console 13](https://www.youtube.com/watch?v=smsBa9YTjA4)
