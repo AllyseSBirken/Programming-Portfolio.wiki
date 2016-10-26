@@ -76,7 +76,7 @@ We are having issues with the pistons.
 3 of them work and 2 work occasionally.
 There is probably something wrong with the electrical/wiring side.
 
-#10/17/16
+##10/17/16
 I worked on the hardware all of class.
 I also rewired a ton and that made the pistons work.
 There were some sensors and drivers plugged into the wrong Arduino board and that is why some of the pistons weren't working.
