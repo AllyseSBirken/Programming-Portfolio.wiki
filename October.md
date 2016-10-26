@@ -102,3 +102,10 @@ They all work and the values run correctly.
 Initially, the acceleration was really slow so I changed it to go faster.
 Hint: when you check values, you type in value NOT event when in the state. 
 I also learned how to use the air compressor. 
+
+##10/24/16
+The SpinnyLifters were jamming into each other (mechanically) so I altered them so they wouldn't crash into each other.
+This took all period.
+
+##10/25/16 
+I wasn't in class today because I was at the Riviera Robotics Presentation.
