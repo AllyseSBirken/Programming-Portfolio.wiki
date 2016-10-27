@@ -109,3 +109,9 @@ This took all period.
 
 ##10/25/16 
 I wasn't in class today because I was at the Riviera Robotics Presentation.
+
+##10/27/16
+Today, I pushed all of console 13's hardware code to GitHub.
+I also moved to working on console 7. 
+Console 7 is a nightmare and everything isn't plugged in correctly.
+Also, the on/off switch is hard to reach so that is a major issue. 
