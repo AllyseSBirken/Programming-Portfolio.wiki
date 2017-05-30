@@ -271,6 +271,7 @@ window.mousePressed = stage.mousePressed.bind(stage);
 window.mouseDragged = stage.mouseDragged.bind(stage);
 window.mouseReleased = stage.mouseReleased.bind(stage);
 
+////////////////////////////////INDEX////////////////////////////////////////////
 <!DOCTYPE html>
 <html>
   <head>
